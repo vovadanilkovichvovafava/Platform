@@ -3,20 +3,128 @@
   "slug": "ai-idea-to-prod",
   "subtitle": "Сделай свой продукт с помощью ИИ — от первой мысли до запуска",
   "description": "Практический трейл без тестов и длинных лекций. Ты учишься работать с ИИ руками: выбираешь модели, пишешь промпты, собираешь команду агентов, подключаешь скиллы и интеграции — и шаг за шагом доводишь собственную идею до работающего продукта. Работы проверяют наставники.",
-  "icon": "🤖",
+  "icon": "Lightbulb",
   "color": "#8b5cf6",
   "modules": [
-    { "file": "01-mir-i-modeli.md", "slug": "ai-prod-01-mir-i-modeli", "title": "Первое касание · 1. Мир с ИИ и выбор модели", "type": "practice", "level": "Beginner", "duration": "1–2 часа", "points": 75, "description": "Что изменил ИИ, почему профессора не зовут считать 5 × 5 и как выбирать модель под задачу. Задание: таблица цен." },
-    { "file": "02-proekt-ideya.md", "slug": "ai-prod-02-proekt-ideya", "title": "Мой проект · шаг 1. Идея", "type": "project", "level": "Beginner", "duration": "1–2 дня", "points": 100, "description": "Придумай идею продукта и обсуди её с Claude. Этот проект ты будешь делать до конца трейла." },
-    { "file": "03-prompt.md", "slug": "ai-prod-03-prompt", "title": "Первое касание · 2. Промпт: как говорить с ИИ", "type": "practice", "level": "Beginner", "duration": "1–2 часа", "points": 75, "description": "Как ИИ понимает твой запрос, из чего состоит хороший промпт и что делать, если модель запуталась. Задание: один запрос — три промпта." },
-    { "file": "04-proekt-plan.md", "slug": "ai-prod-04-proekt-plan", "title": "Мой проект · шаг 2. План", "type": "project", "level": "Beginner", "duration": "1–2 дня", "points": 100, "description": "Преврати идею в чёткий план: пользователь, функции первой версии, этапы и критерий «готово»." },
-    { "file": "05-agenty.md", "slug": "ai-prod-05-agenty", "title": "Начальный уровень · 3. Агенты: работник, прораб и директор", "type": "practice", "level": "Junior", "duration": "2–3 часа", "points": 75, "description": "Декомпозиция, агенты и субагенты: как они получают контекст, когда нужны и как собрать из них команду. Задание: спроектировать сеть агентов." },
-    { "file": "06-proekt-start.md", "slug": "ai-prod-06-proekt-start", "title": "Мой проект · шаг 3. Команда агентов и старт", "type": "project", "level": "Junior", "duration": "3–5 дней", "points": 100, "description": "Собери команду агентов под свой план и начни реализацию. Результат — видео-демо." },
-    { "file": "07-skilly.md", "slug": "ai-prod-07-skilly", "title": "Начальный уровень · 4. Скиллы", "type": "practice", "level": "Junior", "duration": "2–3 часа", "points": 75, "description": "Что такое скилл, как он превращает универсального агента в специалиста, где искать готовые и как писать свои. Задание: скилл до и после." },
-    { "file": "08-proekt-skilly.md", "slug": "ai-prod-08-proekt-skilly", "title": "Мой проект · шаг 4. Скиллы в деле", "type": "project", "level": "Junior", "duration": "2–4 дня", "points": 100, "description": "Добавь скиллы в свой проект и покажи, что они изменили." },
-    { "file": "09-integracii.md", "slug": "ai-prod-09-integracii", "title": "Продвинутый уровень · 5. Интеграции", "type": "practice", "level": "Middle", "duration": "3–4 часа", "points": 75, "description": "API, ключи, вебхуки и MCP простыми словами: как подключать продукт к другим сервисам и не потерять секреты. Задание: утренняя сводка." },
-    { "file": "10-proekt-integracii.md", "slug": "ai-prod-10-proekt-integracii", "title": "Мой проект · шаг 5. Интеграция", "type": "project", "level": "Middle", "duration": "3–5 дней", "points": 100, "description": "Подключи к своему продукту внешний сервис, который даёт пользу пользователю." },
-    { "file": "11-prod.md", "slug": "ai-prod-11-prod", "title": "Продвинутый уровень · 6. Вывод на прод", "type": "practice", "level": "Middle", "duration": "3–4 часа", "points": 75, "description": "Деплой на Сатурн, переменные окружения, база данных, логи и проверка в реальном мире. Задание: первый запуск." },
-    { "file": "12-proekt-final.md", "slug": "ai-prod-12-proekt-final", "title": "Мой проект · шаг 6. Финал", "type": "project", "level": "Middle", "duration": "5–7 дней", "points": 100, "description": "Проверь продукт на разных платформах и живых людях, исправь проблемы и сдай готовый продукт." }
+    {
+      "file": "01-mir-i-modeli.md",
+      "slug": "ai-prod-01-mir-i-modeli",
+      "title": "Первое касание · 1. Мир с ИИ и выбор модели",
+      "type": "practice",
+      "level": "Beginner",
+      "duration": "1–2 часа",
+      "points": 75,
+      "description": "Что изменил ИИ, почему профессора не зовут считать 5 × 5 и как выбирать модель под задачу. Задание: таблица цен."
+    },
+    {
+      "file": "02-proekt-ideya.md",
+      "slug": "ai-prod-02-proekt-ideya",
+      "title": "Мой проект · шаг 1. Идея",
+      "type": "practice",
+      "level": "Beginner",
+      "duration": "1–2 дня",
+      "points": 100,
+      "description": "Придумай идею продукта и обсуди её с Claude. Этот проект ты будешь делать до конца трейла."
+    },
+    {
+      "file": "03-prompt.md",
+      "slug": "ai-prod-03-prompt",
+      "title": "Первое касание · 2. Промпт: как говорить с ИИ",
+      "type": "practice",
+      "level": "Beginner",
+      "duration": "1–2 часа",
+      "points": 75,
+      "description": "Как ИИ понимает твой запрос, из чего состоит хороший промпт и что делать, если модель запуталась. Задание: один запрос — три промпта."
+    },
+    {
+      "file": "04-proekt-plan.md",
+      "slug": "ai-prod-04-proekt-plan",
+      "title": "Мой проект · шаг 2. План",
+      "type": "practice",
+      "level": "Beginner",
+      "duration": "1–2 дня",
+      "points": 100,
+      "description": "Преврати идею в чёткий план: пользователь, функции первой версии, этапы и критерий «готово»."
+    },
+    {
+      "file": "05-agenty.md",
+      "slug": "ai-prod-05-agenty",
+      "title": "Начальный уровень · 3. Агенты: работник, прораб и директор",
+      "type": "practice",
+      "level": "Junior",
+      "duration": "2–3 часа",
+      "points": 75,
+      "description": "Декомпозиция, агенты и субагенты: как они получают контекст, когда нужны и как собрать из них команду. Задание: спроектировать сеть агентов."
+    },
+    {
+      "file": "06-proekt-start.md",
+      "slug": "ai-prod-06-proekt-start",
+      "title": "Мой проект · шаг 3. Команда агентов и старт",
+      "type": "practice",
+      "level": "Junior",
+      "duration": "3–5 дней",
+      "points": 100,
+      "description": "Собери команду агентов под свой план и начни реализацию. Результат — видео-демо."
+    },
+    {
+      "file": "07-skilly.md",
+      "slug": "ai-prod-07-skilly",
+      "title": "Начальный уровень · 4. Скиллы",
+      "type": "practice",
+      "level": "Junior",
+      "duration": "2–3 часа",
+      "points": 75,
+      "description": "Что такое скилл, как он превращает универсального агента в специалиста, где искать готовые и как писать свои. Задание: скилл до и после."
+    },
+    {
+      "file": "08-proekt-skilly.md",
+      "slug": "ai-prod-08-proekt-skilly",
+      "title": "Мой проект · шаг 4. Скиллы в деле",
+      "type": "practice",
+      "level": "Junior",
+      "duration": "2–4 дня",
+      "points": 100,
+      "description": "Добавь скиллы в свой проект и покажи, что они изменили."
+    },
+    {
+      "file": "09-integracii.md",
+      "slug": "ai-prod-09-integracii",
+      "title": "Продвинутый уровень · 5. Интеграции",
+      "type": "practice",
+      "level": "Middle",
+      "duration": "3–4 часа",
+      "points": 75,
+      "description": "API, ключи, вебхуки и MCP простыми словами: как подключать продукт к другим сервисам и не потерять секреты. Задание: утренняя сводка."
+    },
+    {
+      "file": "10-proekt-integracii.md",
+      "slug": "ai-prod-10-proekt-integracii",
+      "title": "Мой проект · шаг 5. Интеграция",
+      "type": "practice",
+      "level": "Middle",
+      "duration": "3–5 дней",
+      "points": 100,
+      "description": "Подключи к своему продукту внешний сервис, который даёт пользу пользователю."
+    },
+    {
+      "file": "11-prod.md",
+      "slug": "ai-prod-11-prod",
+      "title": "Продвинутый уровень · 6. Вывод на прод",
+      "type": "practice",
+      "level": "Middle",
+      "duration": "3–4 часа",
+      "points": 75,
+      "description": "Деплой на Сатурн, переменные окружения, база данных, логи и проверка в реальном мире. Задание: первый запуск."
+    },
+    {
+      "file": "12-proekt-final.md",
+      "slug": "ai-prod-12-proekt-final",
+      "title": "Мой проект · шаг 6. Финал",
+      "type": "project",
+      "level": "Middle",
+      "duration": "5–7 дней",
+      "points": 100,
+      "description": "Проверь продукт на разных платформах и живых людях, исправь проблемы и сдай готовый продукт."
+    }
   ]
 }
